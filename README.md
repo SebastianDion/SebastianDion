@@ -7,9 +7,9 @@
 <h3 align="center">Nerdy Junior Dev</h3>
 
 <p align="left">
-  🔭 Currently working on <strong> getting a J*b</strong> <br/>
+  🔭 Currently working in Metrodata as a <strong>Junior FullStack Developer</strong> <br/>
   🌱 Actively learning <strong>JavaScript, TypeScript, React Native and a bit of Go</strong> <br/>
-  💻 Grinding LeetCode rn
+  💻 Grinding LeetCode as much as I can and when I can
   🎉 Open to collaborate on <strong>anything I can grow from</strong> <br/>
   🌐 Visit my <a href="https://web-portofolio-dion.vercel.app/" target="_blank">portfolio</a> or my <a href="https://seb-tavern.vercel.app/">AI slop portofolio</a><br/> 
   📖 Ex Intern Software Engineer at Adira Finance for 1 year (read my <a href="https://web-portofolio-dion.vercel.app/work"  target="_blank">log</a> for full detail)
